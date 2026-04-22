@@ -1,6 +1,7 @@
 import { FiArrowRight, FiGithub, FiLinkedin, FiMail } from 'react-icons/fi';
 import { FaWhatsapp } from 'react-icons/fa';
 import profileImage from '../assets/images/IMG_2624.JPG.jpeg';
+import resumePDF from '../assets/AMRY-MAHROOF-CV.pdf';
 
 const Hero = () => {
   const socialLinks = [
@@ -29,7 +30,7 @@ const Hero = () => {
               <a href="#projects" className="btn-primary">
                 View Projects <FiArrowRight />
               </a>
-              <a href="/AMRY-MAHROOF-CV.pdf" className="btn-secondary" target="_blank" rel="noopener noreferrer">
+              <a href={resumePDF} className="btn-secondary" target="_blank" rel="noopener noreferrer">
                 Download Resume
               </a>
             </div>
