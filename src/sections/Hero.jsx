@@ -1,7 +1,7 @@
 import { FiArrowRight, FiGithub, FiLinkedin, FiMail } from 'react-icons/fi';
 import { FaWhatsapp } from 'react-icons/fa';
 import profileImage from '../assets/images/IMG_2624.JPG.jpeg';
-import resumePDF from '../assets/AMRY MAHROOF - Software Engineer CV.pdf';
+import resumePDF from "../assets/resume.pdf";
 
 const Hero = () => {
   const socialLinks = [
