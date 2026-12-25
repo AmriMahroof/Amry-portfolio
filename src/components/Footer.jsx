@@ -34,7 +34,7 @@ const Footer = () => {
           <div className="footer-brand fade-in">
             <h3 className="text-gradient">Mohamed Amry</h3>
             <p>
-              Full Stack Developer specializing in building scalable, performant, 
+              Full Stack Developer specializing in building scalable, performant,
               and user-centric web applications with modern technologies.
             </p>
             <div className="footer-social">

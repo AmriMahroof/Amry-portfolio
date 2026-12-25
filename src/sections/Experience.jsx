@@ -1,6 +1,6 @@
 const experiences = [
   {
-    role: 'Fullstack Developer Intern',
+    role: 'Full Stack Developer Intern',
     company: 'Dot-Tech Software (PVT) Ltd.',
     duration: 'August 2025 – February 2026 (Full Time)',
     techStack: ['React', 'Node.js', 'Express', 'GraphQL', 'PostgreSQL', 'MongoDB'],
